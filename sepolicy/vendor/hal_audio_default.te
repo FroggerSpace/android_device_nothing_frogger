@@ -1,0 +1,4 @@
+get_prop(hal_audio_default, boot_status_prop)
+
+# Stock PAL: Awinic speaker protection
+allow hal_audio_default nt_audio_aw_device:chr_file rw_file_perms;

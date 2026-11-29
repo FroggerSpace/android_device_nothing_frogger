@@ -1,3 +1,6 @@
+# Audio
+/dev/aw882xx_smartpa                                                u:object_r:nt_audio_aw_device:s0
+
 # Camera
 /dev/nt_cam_dev                                                    u:object_r:camera_device:s0
 /vendor/lib64/camera/components/com\.qti\.stats\.aecxcore\.so       u:object_r:same_process_hal_file:s0
@@ -34,3 +37,6 @@
 
 # Wakeup
 /sys/devices/platform/hypervisor/hypervisor:qcom,resource-manager-rpc@[0-9a-f]+/wakeup(/.*)?    u:object_r:sysfs_wakeup:s0
+
+# UFS bsg nodes for qseecomd
+/dev/0:0:0:[0-35]                                                  u:object_r:vendor_ufs_lun_bsg_device:s0

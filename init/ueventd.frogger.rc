@@ -17,3 +17,6 @@
 
 # Vibrator
 /dev/ics_sfdc   0660   system   system
+
+# Awinic smart PA control node, opened by the stock PAL
+/dev/aw882xx_smartpa    0660    system    audio
