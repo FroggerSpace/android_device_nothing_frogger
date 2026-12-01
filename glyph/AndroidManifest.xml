@@ -51,6 +51,13 @@
             <meta-data
                 android:name="com.android.settings.category"
                 android:value="com.android.settings.category.ia.homepage" />
+            <!-- Place the entry in the Apps/Sound/Display card so it gets the rounded background -->
+            <meta-data
+                android:name="com.android.settings.group_key"
+                android:value="top_level_personalize_category" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="-15" />
             <meta-data
                 android:name="com.android.settings.icon"
                 android:resource="@drawable/ic_glyph" />
