@@ -124,6 +124,7 @@ msm_show_resume_irq.ko
 msm_sysstats.ko
 msm_video.ko
 nb7vpq904m.ko
+nothing_virtual_ntc.ko
 nothing_bootloader_log.ko
 nothing_check_parts.ko
 nothing_disk_usage.ko
