@@ -102,6 +102,7 @@ icc-debug.ko
 icc-rpmh.ko
 icc-test.ko
 iommu-logger.ko
+led_aw20036.ko
 leds-qti-flash.ko
 leds-qti-tri-led.ko
 llcc-qcom.ko
