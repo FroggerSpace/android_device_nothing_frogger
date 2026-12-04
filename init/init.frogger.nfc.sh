@@ -15,6 +15,7 @@ if [ -f /sys/bus/i2c/devices/1-0008/hw_version ]; then
             esac
 
             setprop vendor.nfc_model "ST21"
+    setprop persist.vendor.nfc_getcplc_completed 1
             ;;
         "ST54*")
             if [ "$sku" = "JPN" ]; then
@@ -22,6 +23,7 @@ if [ -f /sys/bus/i2c/devices/1-0008/hw_version ]; then
             fi
 
             setprop vendor.nfc_model "ST54"
+    setprop persist.vendor.nfc_getcplc_completed 1
             ;;
     esac
 fi
