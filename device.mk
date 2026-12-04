@@ -136,6 +136,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     DeviceExtras
 
+PRODUCT_PACKAGES +=\
+    ParanoidGlyphPhone4a \
+    GlyphAdapter
+
 # Display
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display_id_frogger.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947107087237506.xml
@@ -412,6 +416,8 @@ PRODUCT_PACKAGES += \
 # Soong
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
+    packages/apps/ParanoidGlyph \
+    packages/apps/GlyphAdapter \
     hardware/google/interfaces \
     hardware/google/pixel/pixelstats \
     hardware/google/pixel/power-libperfmgr \
