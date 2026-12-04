@@ -6,4 +6,21 @@
 <resources>
     <!-- Enable auxiliary cameras selector. -->
     <bool name="config_enableAuxCameras">true</bool>
+
+    <!-- Ignore logical auxiliary cameras to avoid duplicate lens entries. -->
+    <bool name="config_ignoreLogicalAuxCameras">true</bool>
+
+    <!-- Logical camera zoom ratios: camera ID, display ratio, exact ratio.
+         Camera 0 = 50MP wide (1x).
+         Logical 0.6x = 8MP IMX355 ultrawide.
+         Logical 3.5x = 50MP Samsung GN5 telephoto. -->
+    <string-array name="config_logicalZoomRatios">
+        <item>0</item>
+        <item>0.6</item>
+        <item>0.625</item>
+
+        <item>0</item>
+        <item>3.5</item>
+        <item>3.5</item>
+    </string-array>
 </resources>
