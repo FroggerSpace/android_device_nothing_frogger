@@ -3,14 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <compatibility-matrix version="2.0" type="framework">
-    <!-- Charging -->
-    <hal format="aidl" optional="true">
-        <name>vendor.noth.hardware.charge</name>
-        <interface>
-            <name>ICharge</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
     <!-- Biometrics -->
     <hal format="aidl" optional="true">
         <name>vendor.goodix.hardware.biometrics.fingerprint</name>
