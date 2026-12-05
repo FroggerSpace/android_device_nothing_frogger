@@ -1,0 +1,24 @@
+//
+// Copyright (C) 2024 Neoteric OS
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "nt-charging-control",
+    init_rc: ["charging-control.rc"],
+    srcs: [
+        "service.cpp",
+        "charging-control.cpp",
+    ],
+    shared_libs: [
+        "liblog",
+        "libbinder_ndk",
+        "android.hardware.health-V2-ndk",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+    vendor: true,
+}

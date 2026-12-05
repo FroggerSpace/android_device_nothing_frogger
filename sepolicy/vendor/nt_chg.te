@@ -1,0 +1,12 @@
+type nt_chg, domain;
+type nt_chg_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(nt_chg)
+
+binder_use(nt_chg)
+hal_client_domain(nt_chg, hal_health)
+
+rw_dir_file(nt_chg, vendor_proc_power_supply)
+rw_dir_file(nt_chg, vendor_sysfs_battery_supply)
+r_dir_file(nt_chg, vendor_sysfs_usb_supply)
+r_dir_file(nt_chg, sysfs_thermal)

@@ -34,3 +34,6 @@
 
 # Wakeup
 /sys/devices/platform/hypervisor/hypervisor:qcom,resource-manager-rpc@[0-9a-f]+/wakeup(/.*)?    u:object_r:sysfs_wakeup:s0
+
+# Charging control
+/vendor/bin/nt-charging-control                     u:object_r:nt_chg_exec:s0
