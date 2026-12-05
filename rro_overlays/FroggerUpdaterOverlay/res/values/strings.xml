@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="updater_server_url" translatable="false">https://raw.githubusercontent.com/FroggerSpace/OTA/main/{device}.json</string>
+    <string name="menu_changelog_url" translatable="false">https://raw.githubusercontent.com/FroggerSpace/OTA/main/changelog_<xliff:g id="device_name">%1$s</xliff:g>.txt</string>
+    <string name="menu_downloads_url" translatable="false" formatted="false">https://github.com/FroggerSpace/OTA/releases</string>
+    <string name="menu_view_downloads" translatable="false" formatted="false">View on GitHub Releases</string>
+</resources>
