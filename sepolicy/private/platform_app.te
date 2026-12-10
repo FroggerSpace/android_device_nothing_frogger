@@ -1,1 +1,1 @@
-get_prop(platform_app, vendor_nothing_feature_prop)
+get_prop(platform_app_all, vendor_nothing_feature_prop)

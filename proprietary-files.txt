@@ -25,12 +25,14 @@ vendor/lib64/libadsp_default_listener.so
 vendor/lib64/libadsprpc.so
 vendor/lib64/libarcsoft_triple_sat.old.so
 vendor/lib64/libarcsoft_triple_sat.so
+vendor/lib64/libarcsoft_triple_zoomtranslator.so
 vendor/lib64/libcdsp_default_listener.so
 vendor/lib64/libcdsprpc.so
 vendor/lib64/libloadalgo_stub.so
 vendor/lib64/libmdsprpc.so
 vendor/lib64/libsdsprpc.so
 vendor/lib64/libssc_default_listener.so
+vendor/lib64/libtriplecam_optical_zoom_control.so
 vendor/lib64/libtriplecam_video_optical_zoom.so
 vendor/lib64/rfs/dsp/libbitml_nsp_73nb_skel.so
 vendor/lib64/rfs/dsp/libdspCV_skel.so
@@ -350,7 +352,7 @@ vendor/lib64/vendor.qti.latencyaidlservice-V1-ndk.so
 system_ext/etc/permissions/advancedSample_camera_extensions.xml
 system_ext/framework/androidx.camera.extensions.impl.advanced.jar;MAKE_COPY_RULE_ONLY
 system_ext/lib64/libencoderjpeg_jni.so
-vendor/bin/hw/vendor.qti.camera.provider-service_64
+vendor/bin/hw/vendor.qti.camera.provider-service_64;DISABLE_CHECKELF
 vendor/etc/camera/basic_param.bin
 vendor/etc/camera/bokeh_caldata_tele_golden.bin
 vendor/etc/camera/bokeh_caldata_uw_golden.bin
@@ -745,7 +747,11 @@ vendor/lib64/libQnnHtpV73Stub.so
 vendor/lib64/libQnnSystem.so
 vendor/lib64/libaidenoiser.so
 vendor/lib64/libaidenoiserv2.so
+vendor/lib64/libaipasserbysegmentation.arcsoft.so
+vendor/lib64/libaiphotoeraser.arcsoft.so
 vendor/lib64/libarc.ion.so
+vendor/lib64/libarcsoft_Anti_EyeGlass_Reflection.so
+vendor/lib64/libarcsoft_Anti_Glass_Reflection.so
 vendor/lib64/libarcsoft_ai_moon.so
 vendor/lib64/libarcsoft_aiscenedetection.so
 vendor/lib64/libarcsoft_beautyshot.so
@@ -787,6 +793,8 @@ vendor/lib64/libcom.qti.chinodeutils.so
 vendor/lib64/libcommonchiutils.so
 vendor/lib64/libfastcvdsp_stub.so
 vendor/lib64/libfastcvopt.so
+vendor/lib64/libflare_reduction.arcsoft.so
+vendor/lib64/libfusioninterpolation.arcsoft.so
 vendor/lib64/libhdr10plus.so
 vendor/lib64/libhdr_stub.so
 vendor/lib64/libhme.so
@@ -796,6 +804,7 @@ vendor/lib64/libipebpsstriping170.so
 vendor/lib64/libipebpsstriping480.so
 vendor/lib64/libisphwsetting.so
 vendor/lib64/libjpege.so
+vendor/lib64/liblivephotosr.arcsoft.so
 vendor/lib64/libmctfengine_stub.so
 vendor/lib64/libmfGhostDetection.so
 vendor/lib64/libmfec.so
@@ -838,6 +847,7 @@ vendor/lib64/libqll10.so
 vendor/lib64/libqllengine.so
 vendor/lib64/libqsegnet.so
 vendor/lib64/libqshcamera.so
+vendor/lib64/libscenesegmentation.arcsoft.so
 vendor/lib64/libsfeShiftExtrapolation.so
 vendor/lib64/libswregistrationalgo.so
 vendor/lib64/libsynx.so
@@ -851,6 +861,7 @@ vendor/lib64/libwa_opticalzoomfactor.so
 vendor/lib64/vendor.qti.hardware.camera.aon-service-impl.so
 vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
+vendor/lib64/vendor.qti.hardware.camera.postproc@1.0.so:vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-nothing.so
 
 # Charging
 vendor/etc/charger_fw_fstab.qti
@@ -956,7 +967,7 @@ vendor/lib64/vendor.qti.diaghal@1.0.so;MODULE_SUFFIX=_vendor
 # Display
 vendor/bin/feature_enabler_client
 vendor/bin/hw/vendor.qti.hardware.display.color-service
-vendor/bin/hw/vendor.qti.hardware.lights.service
+vendor/bin/hw/vendor.qti.hardware.lights.service;DISABLE_CHECKELF
 vendor/bin/ppd
 vendor/bin/qdcmss
 vendor/etc/clstc_config_library.xml
