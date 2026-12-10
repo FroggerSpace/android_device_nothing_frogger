@@ -587,7 +587,6 @@ vendor/lib64/camera/com.qti.tuned.frogger_s5kjn5_tele.bin
 vendor/lib64/camera/com.qti.tuned.frogger_s5kjn5_tele_v2.bin
 vendor/lib64/camera/com.qti.tuned.frogger_s5kjn5_tele_v3.bin
 vendor/lib64/camera/com.qti.tuned.frogger_s5kkd1_front.bin
-vendor/lib64/camera/com.qti.tuned.frogger_s5kkd1_front.bin
 vendor/lib64/camera/components/com.arcsoft.node.smooth_transition.so
 vendor/lib64/camera/components/com.arcsoft.node.undistort.so
 vendor/lib64/camera/components/com.qti.eisv2.so
@@ -834,7 +833,6 @@ vendor/lib64/libos.so
 vendor/lib64/libpfr.so
 vendor/lib64/libpnc_cl_program.bin
 vendor/lib64/libportrait_repair_qnn.so
-vendor/lib64/libpnc_cl_program.bin
 vendor/lib64/libqll.so
 vendor/lib64/libqll10.so
 vendor/lib64/libqllengine.so
