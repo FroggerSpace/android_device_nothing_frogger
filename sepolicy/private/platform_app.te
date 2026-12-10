@@ -1,1 +1,7 @@
 get_prop(platform_app_all, vendor_nothing_feature_prop)
+
+# TEMP: Nothing Camera (platform_app_36) looks up the QspmHAL perf service
+# at startup; without the client domain servicemanager denies find
+# (avc denied { find } vendor_hal_qspmhal_service, 2026-12-10 device log).
+hal_client_domain(platform_app, vendor_hal_qspmhal)
+hal_client_domain(platform_app_36, vendor_hal_qspmhal)
