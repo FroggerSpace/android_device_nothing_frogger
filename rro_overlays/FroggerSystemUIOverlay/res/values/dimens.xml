@@ -7,10 +7,13 @@
     <dimen name="physical_power_button_center_screen_location_y">1030px</dimen>
 
     <!-- The padding on the top of the statusbar (usually 0). -->
-    <dimen name="status_bar_padding_top">20px</dimen>
+    <dimen name="status_bar_padding_top">0dp</dimen>
 
     <!-- The padding on the start of the status bar. -->
-    <dimen name="status_bar_padding_start">60px</dimen>
+    <dimen name="status_bar_padding_start">14dp</dimen>
+
+    <!-- The padding on the end of the status bar. -->
+    <dimen name="status_bar_padding_end">4dp</dimen>
 
     <!-- Microns/ums (1000 um = 1mm) per pixel for the given device. If unspecified, UI that
          relies on this value will not be sized correctly. -->
