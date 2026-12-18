@@ -134,7 +134,7 @@ TARGET_KERNEL_SOURCE := kernel/nothing/sm7635
 TARGET_KERNEL_CONFIG := \
     gki_defconfig \
     vendor/pineapple_GKI.config
-TARGET_MERGE_DTBS_WILDCARD := *volcano*
+# TARGET_MERGE_DTBS_WILDCARD := *volcano*
 
 # Kernel Modules
 BOARD_SYSTEM_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/modules.load.system_dlkm))
