@@ -423,11 +423,6 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     packages/apps/ParanoidGlyph \
     packages/apps/GlyphAdapter \
-    hardware/google/interfaces \
-    hardware/google/pixel/pixelstats \
-    hardware/google/pixel/power-libperfmgr \
-    hardware/lineage/interfaces/power-libperfmgr \
-    hardware/qcom-caf/common/libqti-perfd-client \
     kernel/nothing/sm7635
 
 # Storage
