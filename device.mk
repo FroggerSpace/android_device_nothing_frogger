@@ -312,6 +312,7 @@ PRODUCT_PACKAGES += \
     FroggerSettingsOverlay \
     FroggerSettingsProviderOverlay \
     FroggerSystemUIOverlay \
+    FroggerUpdaterOverlay \
     FroggerWallpaperPicker2Overlay \
     FroggerWallpaperPicker2PixelOverlay \
     FroggerWifiOverlay \

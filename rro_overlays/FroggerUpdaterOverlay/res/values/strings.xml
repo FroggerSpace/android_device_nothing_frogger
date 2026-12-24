@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="updater_server_url" translatable="false">https://raw.githubusercontent.com/FroggerSpace/OTA/main/{device}.json</string>
+    <string name="menu_changelog_url" translatable="false">https://raw.githubusercontent.com/FroggerSpace/OTA/main/changelog_frogger.txt</string>
+    <string name="menu_downloads_url" translatable="false">https://github.com/FroggerSpace/OTA/releases</string>
+    <string name="report_issue_url" translatable="false">https://github.com/FroggerSpace/OTA/issues</string>
+    <string name="header_download_url" translatable="false">github.com/FroggerSpace/OTA</string>
+    <string name="blocked_update_info_url" translatable="false">https://github.com/FroggerSpace/OTA/releases</string>
+</resources>
